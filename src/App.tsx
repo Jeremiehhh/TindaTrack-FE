@@ -10,6 +10,8 @@ import CustomersPage from './pages/CustomersPage'
 import PosPage from './pages/PosPage'
 import SalesPage from './pages/SalesPage'
 import UtangPage from './pages/UtangPage'
+import ReportsPage from './pages/ReportsPage'
+import UsersPage from './pages/UsersPage'
 
 export default function App() {
   return (
@@ -31,6 +33,22 @@ export default function App() {
               <Route path="customers" element={<CustomersPage />} />
               <Route path="sales" element={<SalesPage />} />
               <Route path="utang" element={<UtangPage />} />
+              <Route
+                path="reports"
+                element={
+                  <RequireAuth roles={['Owner']}>
+                    <ReportsPage />
+                  </RequireAuth>
+                }
+              />
+              <Route
+                path="users"
+                element={
+                  <RequireAuth roles={['Owner']}>
+                    <UsersPage />
+                  </RequireAuth>
+                }
+              />
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

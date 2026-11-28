@@ -1,0 +1,117 @@
+/* ==========================================================
+   Reports: column chart and top products bars
+   Single series in the brand teal (#0d9488, validated vs white).
+   Text always uses text tokens, never the bar color.
+   ========================================================== */
+
+.input-auto {
+  width: auto;
+}
+
+.chart {
+  position: relative;
+  width: 100%;
+  min-height: 260px;
+}
+.chart svg {
+  display: block;
+}
+.chart-grid {
+  stroke: #eef2f3;
+  stroke-width: 1;
+}
+.chart-baseline {
+  stroke: var(--border-strong);
+  stroke-width: 1;
+}
+.chart-tick {
+  fill: var(--text-3);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.chart-label {
+  fill: var(--text);
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.chart-bar {
+  fill: var(--brand-600);
+  transition: opacity 0.12s;
+}
+.chart-bar.dim {
+  opacity: 0.35;
+}
+.chart-tooltip {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  display: grid;
+  gap: 1px;
+  min-width: 120px;
+  padding: 8px 12px;
+  background: var(--text);
+  color: #fff;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-lg);
+  font-size: 0.85rem;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.chart-tooltip .subtle {
+  color: #a9bcc1;
+}
+
+/* ---------- Top products ---------- */
+.top-products {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+.top-products li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.rank {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: var(--text-2);
+}
+.top-main {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+}
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.hbar-track {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.hbar {
+  height: 12px;
+  min-width: 4px;
+  border-radius: 0 4px 4px 0;
+  background: var(--brand-600);
+}
+.hbar-value {
+  flex: none;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-2);
+}

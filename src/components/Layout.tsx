@@ -28,6 +28,13 @@ const sections: { title: string; items: NavItem[] }[] = [
       { to: '/utang', label: 'Utang', icon: 'wallet' },
     ],
   },
+  {
+    title: 'Owner',
+    items: [
+      { to: '/reports', label: 'Reports', icon: 'chart', roles: ['Owner'] },
+      { to: '/users', label: 'Users', icon: 'userCog', roles: ['Owner'] },
+    ],
+  },
 ]
 
 /** App shell: sidebar navigation on the left, page content on the right. */
