@@ -1,0 +1,108 @@
+/* ==========================================================
+   TindaTrack - global styles and design tokens
+   ========================================================== */
+
+:root {
+  /* Brand */
+  --brand-50: #f0fdfa;
+  --brand-100: #ccfbf1;
+  --brand-500: #14b8a6;
+  --brand-600: #0d9488;
+  --brand-700: #0f766e;
+  --brand-800: #115e59;
+  --brand-900: #0b3b36;
+  --accent: #f59e0b;
+  --accent-soft: #fef3c7;
+
+  /* Neutrals */
+  --bg: #f5f7f8;
+  --surface: #ffffff;
+  --surface-2: #f8fafb;
+  --border: #e3e8eb;
+  --border-strong: #cfd8dc;
+  --text: #0f1f24;
+  --text-2: #4a5a60;
+  --text-3: #7b8a90;
+
+  /* Status */
+  --success: #15803d;
+  --success-soft: #dcfce7;
+  --danger: #dc2626;
+  --danger-soft: #fee2e2;
+  --warning: #b45309;
+  --warning-soft: #fef3c7;
+  --info: #1d4ed8;
+  --info-soft: #dbeafe;
+
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(15, 31, 36, 0.06);
+  --shadow: 0 1px 3px rgba(15, 31, 36, 0.08), 0 4px 16px rgba(15, 31, 36, 0.05);
+  --shadow-lg: 0 20px 50px rgba(15, 31, 36, 0.18);
+
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--brand-700);
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+.muted {
+  color: var(--text-2);
+}
+
+.subtle {
+  color: var(--text-3);
+  font-size: 0.87rem;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.center-screen {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  gap: 8px;
+}
