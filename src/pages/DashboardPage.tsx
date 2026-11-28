@@ -63,9 +63,14 @@ export default function DashboardPage() {
         title={`${greeting()}, ${firstName}!`}
         subtitle={`Here's how the store is doing today, ${date(today)}.`}
         actions={
-          <button className="btn btn-secondary" onClick={reload}>
-            <Icon name="refresh" size={16} /> Refresh
-          </button>
+          <>
+            <button className="btn btn-secondary" onClick={reload}>
+              <Icon name="refresh" size={16} /> Refresh
+            </button>
+            <Link to="/pos" className="btn btn-primary">
+              <Icon name="cart" size={16} /> New sale
+            </Link>
+          </>
         }
       />
 

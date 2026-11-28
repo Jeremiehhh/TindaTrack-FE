@@ -14,7 +14,10 @@ interface NavItem {
 const sections: { title: string; items: NavItem[] }[] = [
   {
     title: 'Overview',
-    items: [{ to: '/', label: 'Dashboard', icon: 'dashboard' }],
+    items: [
+      { to: '/', label: 'Dashboard', icon: 'dashboard' },
+      { to: '/pos', label: 'New sale', icon: 'cart' },
+    ],
   },
   {
     title: 'Store',
