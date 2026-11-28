@@ -16,6 +16,10 @@ const sections: { title: string; items: NavItem[] }[] = [
     title: 'Overview',
     items: [{ to: '/', label: 'Dashboard', icon: 'dashboard' }],
   },
+  {
+    title: 'Store',
+    items: [{ to: '/products', label: 'Products', icon: 'box' }],
+  },
 ]
 
 /** App shell: sidebar navigation on the left, page content on the right. */
