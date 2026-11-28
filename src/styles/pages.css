@@ -159,6 +159,22 @@
   font-weight: 600;
 }
 
+/* ---------- Person cell (avatar + name) ---------- */
+.person {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.avatar-soft {
+  width: 34px;
+  height: 34px;
+  background: var(--brand-50);
+  color: var(--brand-700);
+}
+.danger-text {
+  color: var(--danger);
+}
+
 /* ---------- Progress bar (utang paid) ---------- */
 .progress {
   height: 6px;

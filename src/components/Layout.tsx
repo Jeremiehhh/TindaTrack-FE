@@ -18,7 +18,10 @@ const sections: { title: string; items: NavItem[] }[] = [
   },
   {
     title: 'Store',
-    items: [{ to: '/products', label: 'Products', icon: 'box' }],
+    items: [
+      { to: '/products', label: 'Products', icon: 'box' },
+      { to: '/customers', label: 'Customers', icon: 'users' },
+    ],
   },
 ]
 
