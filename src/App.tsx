@@ -8,6 +8,8 @@ import LoginPage from './pages/LoginPage'
 import ProductsPage from './pages/ProductsPage'
 import CustomersPage from './pages/CustomersPage'
 import PosPage from './pages/PosPage'
+import SalesPage from './pages/SalesPage'
+import UtangPage from './pages/UtangPage'
 
 export default function App() {
   return (
@@ -27,6 +29,8 @@ export default function App() {
               <Route path="pos" element={<PosPage />} />
               <Route path="products" element={<ProductsPage />} />
               <Route path="customers" element={<CustomersPage />} />
+              <Route path="sales" element={<SalesPage />} />
+              <Route path="utang" element={<UtangPage />} />
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

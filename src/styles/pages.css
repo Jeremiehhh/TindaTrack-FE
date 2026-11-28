@@ -175,6 +175,16 @@
   color: var(--danger);
 }
 
+.paid-cell {
+  display: grid;
+  gap: 4px;
+  min-width: 90px;
+}
+.quick-amounts {
+  display: flex;
+  gap: 8px;
+}
+
 /* ---------- Progress bar (utang paid) ---------- */
 .progress {
   height: 6px;
